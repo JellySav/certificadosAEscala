@@ -1,0 +1,19 @@
+{
+  "name": "certificados-a-escala",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Certificados de participación con Compressed NFTs (Bubblegum V2) en Solana Devnet",
+  "scripts": {
+    "arbol": "node 01-crear-arbol.mjs",
+    "lote": "node 02-emitir-lote.mjs",
+    "consultar": "node 03-consultar.mjs"
+  },
+  "dependencies": {
+    "@metaplex-foundation/digital-asset-standard-api": "^2.0.0",
+    "@metaplex-foundation/mpl-bubblegum": "^5.0.0",
+    "@metaplex-foundation/umi": "^1.0.0",
+    "@metaplex-foundation/umi-bundle-defaults": "^1.0.0",
+    "dotenv": "^16.4.5"
+  }
+}
